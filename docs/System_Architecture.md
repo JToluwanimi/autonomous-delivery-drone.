@@ -35,3 +35,23 @@
 ## Dual-Controller Architecture
 
 The payload release mechanism uses a companion controller approach:
+
+```
+┌─────────────┐   PWM     ┌──────────────┐   PWM   ┌─────────────┐
+│  Pixhawk    │─────────▶│ Arduino UNO  │────────▶│ MG996R      │
+│  (AUX out)  │  1000-    │ (Companion)  │         │ Servo       │
+│             │  2000µs   │              │         │ (Door)      │
+└─────────────┘           └──────────────┘         └─────────────┘
+```
+
+**Rationale:** Isolates payload actuation from the flight-critical PX4 stack. If the servo fails, flight continues. Enables independent failsafe logic.
+
+## Power Distribution
+
+- **Main battery:** TCB 5200mAh 35C 14.8V LiPo
+- **Power distribution board (PDB):** Integrated into F450 frame
+- **ESC power:** From PDB
+- **Pixhawk power:** From power module (5.3V regulated)
+- **Arduino power:** From ESCs BEC or independent 5V regulator
+- **Servo power:** Separate 5V BEC (avoids brownouts on flight controller)
+```
