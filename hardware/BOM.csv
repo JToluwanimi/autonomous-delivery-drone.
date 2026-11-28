@@ -1,0 +1,15 @@
+Item,Component,Model/Specification,Quantity,Unit_Price_USD,Total_USD,Source,Notes
+1,Frame,DJI F450 Flame Wheel,1,25.00,25.00,Local/Online,X-frame carbon fibre arms
+2,Motor,BLDC A2212/13T 1000KV,4,8.00,32.00,Local/Online,Brushless
+3,ESC,30A Electronic Speed Controller,4,6.00,24.00,Local/Online,With BEC
+4,Propeller,1045 10x4.5 inch,4,1.50,6.00,Local/Online,2 CW + 2 CCW
+5,Battery,TCB 5200mAh 35C 14.8V LiPo,1,35.00,35.00,Local,Sold separately
+6,Autopilot,Pixhawk Flight Controller,1,80.00,80.00,Online,Clone or genuine
+7,GPS,Ublox NEO-M8N,1,18.00,18.00,Online,With compass
+8,Telemetry,3DR Radio 915 MHz pair,1,25.00,25.00,Online,Air + ground unit
+9,Ultrasonic,HC-SR04,1,2.00,2.00,Local,Obstacle detection
+10,Servo,MG996R,1,6.00,6.00,Local,Payload door
+11,Payload Box,Custom 3D-printed,1,5.00,5.00,3D print,Water-resistant
+12,Power Module,Pixhawk PM,1,12.00,12.00,Online,Voltage/current sensing
+13,RC System,Futaba T4YF,1,120.00,120.00,Online,Reused from SIWES
+,,,,TOTAL,390.00,,Cost approximate 2024
